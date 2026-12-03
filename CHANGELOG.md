@@ -2,6 +2,10 @@
 
 All notable changes to `laravel-emailreputationapi` will be documented in this file.
 
+## 1.0.1 - 2026-12-02
+
+- Install on new Laravel 13 apps, which ship Guzzle 8: the package no longer pins Guzzle and uses whatever Laravel's HTTP client requires
+
 ## 1.0.0 - 2026-12-02
 
 A rewrite for the new EmailReputationAPI.
