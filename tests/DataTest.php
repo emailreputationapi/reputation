@@ -55,3 +55,15 @@ it('leaves empty and non-string values to other rules', function (mixed $value) 
     'number' => 12345,
     'array' => [['a@b.io']],
 ]);
+
+it('recognizes education domains', function () {
+    $check = Check::fromArray([
+        'verdict' => 'allow',
+        'reasons' => [],
+        'email' => 'a@mit.edu',
+        'domain' => ['name' => 'mit.edu', 'type' => 'education', 'listed_since' => null],
+        'checks' => ['syntax' => true, 'tld' => true],
+    ]);
+
+    expect($check->domain->type)->toBe(DomainType::Education);
+});

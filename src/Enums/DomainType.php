@@ -9,5 +9,6 @@ enum DomainType: string
     case Personal = 'personal';
     case Business = 'business';
     case Government = 'government';
+    case Education = 'education';
     case Unknown = 'unknown';
 }
