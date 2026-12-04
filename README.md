@@ -10,7 +10,7 @@ This package checks addresses from your Laravel app, gives you a validation rule
 composer require emailreputationapi/reputation
 ```
 
-Create a free account at [emailreputationapi.com](https://emailreputationapi.com), generate an API key on your dashboard, and add it to `.env`:
+Start a free trial at [emailreputationapi.com](https://emailreputationapi.com), generate an API key on your dashboard, and add it to `.env`:
 
 ```dotenv
 EMAIL_REPUTATION_API_KEY=your-api-key
@@ -90,14 +90,14 @@ Reputation::findReport($report->id)->isConfirmed();
 Reputation::reports(); // your reports, newest first
 ```
 
-Free plans can report 20 bots a month; paid plans are unlimited.
+During the free trial you can report 20 bots a month; paid plans are unlimited.
 
 ## Usage
 
 ```php
 $usage = Reputation::usage();
 
-$usage->plan;            // "free"
+$usage->plan;            // "trial", "essential", "enterprise" or "none"
 $usage->checksRemaining; // 63 (null when unlimited)
 $usage->resetsAt;        // "2027-01-01T00:00:00+00:00"
 ```
